@@ -33,7 +33,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { Badge } from "@/components/ui/badge";
 
 // -----------------------------------------------------------------------------
-// Good Morning Technology — Landing Page (no dark mode, no purple gradients)
+// Good Morning Technology — Landing Page
 // -----------------------------------------------------------------------------
 const goToApp = () => {
   window.open("https://app.gmt.software"); // Replace with the actual app URL
